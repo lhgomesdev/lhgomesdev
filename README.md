@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lhgomes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
@@ -56,12 +57,13 @@
 
 While my current professional focus is on AI and Cloud ecosystems, I enjoy building interactive web applications, games, and utility tools that challenge my logic and UI/UX skills.
 
-### 🎲 [PitagorasVirtual](https://github.com/lhgomesdev/pitagorasVirtual)
+### 🎲 <a href="https://github.com/lhgomesdev/pitagorasVirtual" target="_blank">PitagorasVirtual</a>
 A digital adaptation of the "Pitágoras" board game. This mathematical party game features both Singleplayer and Local Multiplayer modes, focusing on engaging gameplay and dynamic interactions.
 - **Tech Stack:** Vanilla JavaScript, HTML5, CSS3 (Tailwind CSS).
 
-### 💎 [DiamondCasinoCalc](https://github.com/lhgomesdev/DiamondCasinoCalc)
+### 💎 <a href="https://github.com/lhgomesdev/DiamondCasinoCalc" target="_blank">DiamondCasinoCalc</a>
 A utility calculator designed to optimize planning for the Diamond Casino Heist in Grand Theft Auto Online (GTAO). It demonstrates practical DOM manipulation and logic to help players calculate and maximize their in-game outcomes.
 - **Tech Stack:** HTML, CSS, JavaScript.
+
 ---
 <p align="center"><i>"Building scalable solutions to solve real-world problems."</i></p>
