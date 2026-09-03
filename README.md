@@ -1,69 +1,94 @@
-<h1 align="center">Hi there, I'm Luiz Henrique Gomes 👋</h1>
+# Hi there, I'm Luiz Henrique Gomes
 
-<h3 align="center">Junior Software Developer | Applied AI & Automation | Cloud Computing</h3>
+### AI Developer | Generative AI Agents & MCP | Google Cloud Platform
 
-<p align="center">
-  I am a Computer Science student and a Junior Software Developer passionate about building intelligent solutions. My current focus lies in designing and deploying AI Agents, streamlining workflows, and leveraging Cloud environments to solve real-world business challenges.
-</p>
+AI Developer with a solid Software Engineering background, building production Generative AI systems: MCP servers in production, LLM orchestration (Gemini, Claude via LiteLLM), AI Agents (Vertex AI Agents, LangGraph), and RAG pipelines — running on the full GCP stack.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lhgomes/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lhgomes/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1e2327?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lhgomes.dev.br)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 **B.S. in Computer Science** student at Anhembi Morumbi University (Expected Nov 2027).
-- 💼 Currently working as a **Junior Software Developer @ Gentrop**.
-- 🤖 Specialized in **Applied AI**, developing and automating AI Agents using **Python** and **Google Cloud Platform (GCP)**.
-- ☁️ Experienced with advanced tools like **Google ADK, Vertex AI, and Gemini Enterprise**.
-- 🔍 Constantly exploring **Prompt Engineering**, Software Architecture, and Generative AI.
-- 🎯 **Goal:** To continuously aggregate value, scale solutions, and innovate within the AI and Cloud ecosystems.
+- 🎓 **B.S. in Computer Science** student at Anhembi Morumbi University (expected Dec 2027)
+- 💼 **AI Developer @ Gentrop** — building and operating production Generative AI systems
+- 🤖 Design and run **MCP servers, LLM orchestration (Gemini, Claude via LiteLLM), AI Agents (Vertex AI Agents, LangGraph), and RAG pipelines**
+- ☁️ Full GCP stack day-to-day: **Vertex AI, BigQuery (cost & performance optimization), Cloud Storage, Dataflow, Cloud Composer**
+- 🛡️ Apply **AI Safety & Responsible AI** in practice — model cards, bias mitigation, red-teaming
+- 🗣️ Lead architecture discussions and translate technical requirements into business solutions
+- 🌎 Portuguese (native) · English (C1) · Spanish (A2)
+- 🎯 **Goal:** looking for Mid-level opportunities in AI at larger companies
 
 ---
 
 ## 🚀 Tech Stack & Tools
 
 ### **Languages**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
 
-### **AI & Cloud**
-<p align="left">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP" />
-  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Vertex AI" />
-  <img src="https://img.shields.io/badge/Generative_AI-009688?style=for-the-badge&logo=google&logoColor=white" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="Prompt Engineering" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### **Generative AI & Agents**
+
+![MCP](https://img.shields.io/badge/MCP_Servers-FF9900?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6E56CF?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Vertex AI Agents](https://img.shields.io/badge/Vertex_AI_Agents-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-black?style=for-the-badge)
+
+### **GCP & Data**
+
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Dataflow](https://img.shields.io/badge/Dataflow-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ### **Tools & Version Control**
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Workspace" />
-</p>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 ---
 
 ## 🏆 Featured Projects
 
-While my current professional focus is on AI and Cloud ecosystems, I enjoy building interactive web applications, games, and utility tools that challenge my logic and UI/UX skills.
+### 💰 [lhg-finance](https://github.com/lhgomesdev/lhg-finance)
 
-### 🎲 <a href="https://github.com/lhgomesdev/pitagorasVirtual" target="_blank">PitagorasVirtual</a>
-A digital adaptation of the "Pitágoras" board game. This mathematical party game features both Singleplayer and Local Multiplayer modes, focusing on engaging gameplay and dynamic interactions.
-- **Tech Stack:** Vanilla JavaScript, HTML5, CSS3 (Tailwind CSS).
+Multi-user personal finance web app — each user manages their own finances independently. Includes a dashboard with interactive charts.
 
-### 💎 <a href="https://github.com/lhgomesdev/DiamondCasinoCalc" target="_blank">DiamondCasinoCalc</a>
-A utility calculator designed to optimize planning for the Diamond Casino Heist in Grand Theft Auto Online (GTAO). It demonstrates practical DOM manipulation and logic to help players calculate and maximize their in-game outcomes.
-- **Tech Stack:** HTML, CSS, JavaScript.
+- **Tech Stack:** Django 6, SQLite, Chart.js, plain CSS (no build step)
+
+### 🗡️ [daggerheart-discord-bot](https://github.com/lhgomesdev/daggerheart-discord-bot)
+
+A full-featured Discord bot for tabletop RPG sessions running the Daggerheart system: dice rolling, encounter management with smart autocomplete, character sheets, and a persistent "Fear" tracker for game masters.
+
+- **Tech Stack:** Node.js, discord.js v14
+
+### 🌐 [portfolio](https://github.com/lhgomesdev/portfolio)
+
+My personal site, [lhgomes.dev.br](https://lhgomes.dev.br) — a single-page static site with no frameworks or build step, with a small custom i18n system (PT/EN).
+
+- **Tech Stack:** HTML5, CSS3, Vanilla JavaScript
+
+<details>
+<summary><strong>🎲 Other projects (games & utilities)</strong></summary>
+<br>
+
+**[PitagorasVirtual](https://github.com/lhgomesdev/pitagorasVirtual)** — a digital adaptation of the "Pitágoras" math board game, with Singleplayer and Local Multiplayer modes.
+_Tech: Vanilla JavaScript, HTML5, Tailwind CSS_
+
+**[DiamondCasinoCalc](https://github.com/lhgomesdev/DiamondCasinoCalc)** — a utility calculator for planning the Diamond Casino Heist payout split in GTA Online.
+_Tech: HTML, CSS, JavaScript_
+
+</details>
 
 ---
-<p align="center"><i>"Building scalable solutions to solve real-world problems."</i></p>
+
+*"Building scalable solutions to solve real-world problems."*
