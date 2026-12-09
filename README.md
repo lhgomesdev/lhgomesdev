@@ -59,30 +59,39 @@ AI Developer with a solid Software Engineering background, building production G
 
 ## 🏆 Featured Projects
 
-### 💰 [lhg-finance](https://github.com/lhgomesdev/lhg-finance)
+### 🍊 [OrangeSentinel](https://github.com/lhgomesdev/oranges-sentinel-motor)
 
-Multi-user personal finance web app — each user manages their own finances independently. Includes a dashboard with interactive charts.
+A simulated digital bank with a **graph-based anti-fraud engine** that finds money mule accounts used in Pix scams. Each account gets an explainable risk score (0–100) with its reasons; on the simulator the engine reached **0.96 recall and 1.00 precision**. Four services: [auth](https://github.com/lhgomesdev/oranges-sentinel-auth) (JWT RS256 + JWKS), [bank](https://github.com/cauaperin/oranges-sentinel), [engine](https://github.com/lhgomesdev/oranges-sentinel-motor) and [web](https://github.com/lhgomesdev/oranges-sentinel-frontend). [Live app](https://oranges-sentinel-frontend.onrender.com).
 
-- **Tech Stack:** Django 6, SQLite, Chart.js, plain CSS (no build step)
+- **Tech Stack:** Java, Spring Boot, JGraphT, PostgreSQL, Vue 3, Docker
+
+### 🛡️ [kyc-triage-agent](https://github.com/lhgomesdev/kyc-triage-agent)
+
+An AI agent that screens new clients for an audit firm (KYC/AML). The risk level is decided by deterministic, tested Python; the LLM only writes the opinion, and a final check rejects text that contradicts the decision. Unavailable sources, namesakes and tampered evidence always escalate to a human.
+
+- **Tech Stack:** Python, Google ADK, Gemini, BigQuery, Cloud Storage, IAM
 
 ### 🗡️ [daggerheart-discord-bot](https://github.com/lhgomesdev/daggerheart-discord-bot)
 
-A full-featured Discord bot for tabletop RPG sessions running the Daggerheart system: dice rolling, encounter management with smart autocomplete, character sheets, and a persistent "Fear" tracker for game masters.
+A Discord bot for tabletop RPG sessions running the Daggerheart system: Hope/Fear rolls, encounter management with autocomplete, character sheets and a persistent Fear tracker.
 
 - **Tech Stack:** Node.js, discord.js v14
 
-### 🌐 [portfolio](https://github.com/lhgomesdev/portfolio)
-
-My personal site, [lhgomes.dev.br](https://lhgomes.dev.br) — a single-page static site with no frameworks or build step, with a small custom i18n system (PT/EN).
-
-- **Tech Stack:** HTML5, CSS3, Vanilla JavaScript
-
 <details>
-<summary><strong>🎲 Other projects (games & utilities)</strong></summary>
+<summary><strong>🎲 Other projects</strong></summary>
 <br>
 
+**[Verbbo](https://github.com/kauassilva/verbbo)** — a teaching compiler that turns Portuguese sentences into Java (group project for college).
+_Tech: Java, Maven_
+
+**[lhg-finance](https://github.com/lhgomesdev/lhg-finance)** — a multi-user personal finance web app with dashboard and recurring expenses.
+_Tech: Django, SQLite, Chart.js_
+
+**[portfolio](https://github.com/lhgomesdev/portfolio)** — my site, [lhgomes.dev.br](https://lhgomes.dev.br): hand-written HTML/CSS/JS, PT/EN.
+_Tech: HTML5, CSS3, Vanilla JavaScript_
+
 **[PitagorasVirtual](https://github.com/lhgomesdev/pitagorasVirtual)** — a digital adaptation of the "Pitágoras" math board game, with Singleplayer and Local Multiplayer modes.
-_Tech: Vanilla JavaScript, HTML5, Tailwind CSS_
+_Tech: Vanilla JavaScript, HTML5_
 
 **[DiamondCasinoCalc](https://github.com/lhgomesdev/DiamondCasinoCalc)** — a utility calculator for planning the Diamond Casino Heist payout split in GTA Online.
 _Tech: HTML, CSS, JavaScript_
