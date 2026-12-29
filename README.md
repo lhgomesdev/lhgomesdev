@@ -17,7 +17,7 @@ I work with generative AI in production: agents, MCP servers, LLM orchestration 
 
 A simulated digital bank with an anti-fraud engine that finds **money mule accounts** used in Pix scams. The engine turns the transfer network into a graph and gives each account a 0–100 risk score that comes with its reasons.
 
-**0.96** recall · **1.00** precision · **4** microservices ([auth](https://github.com/lhgomesdev/oranges-sentinel-auth), [bank](https://github.com/cauaperin/oranges-sentinel), [engine](https://github.com/lhgomesdev/oranges-sentinel-motor), [web](https://github.com/lhgomesdev/oranges-sentinel-frontend)) · [live app](https://oranges-sentinel-frontend.onrender.com)
+**0.96** recall · **1.00** precision · **4** microservices ([auth](https://github.com/lhgomesdev/oranges-sentinel-auth), [bank](https://github.com/cauaperin/oranges-sentinel), [engine](https://github.com/lhgomesdev/oranges-sentinel-motor), [web](https://github.com/lhgomesdev/oranges-sentinel-frontend))
 
 `Java` `Spring Boot` `JGraphT` `PostgreSQL` `Vue 3`
 
