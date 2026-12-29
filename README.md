@@ -29,6 +29,14 @@ An agent that screens new clients for an audit firm (KYC/AML). The risk level is
 
 `Python` `Google ADK` `Gemini` `BigQuery`
 
+### 🎮 [LHGames](https://github.com/lhgomesdev/LHGames) · AI agent, game library
+
+My personal game library with AI curation: it imports my Steam games, tracks spending and suggests what to play next, based on the library and on a memory of my taste that I approve. The AI never writes on its own: it creates a proposal, and only my confirmation changes the data.
+
+**280+** tests · **20** AI eval scenarios · **0** AI changes without my approval
+
+`Python` `FastAPI` `LiteLLM` `Vue 3` `TypeScript` `Supabase`
+
 <details>
 <summary><strong>More projects</strong></summary>
 <br>
